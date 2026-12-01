@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gweezy-m.github.io/sitemap.xml
